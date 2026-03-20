@@ -1,0 +1,16 @@
+# Bỏ qua thư mục chứa file đã biên dịch (file .class)
+bin/
+target/
+
+# Bỏ qua các file cấu hình riêng của Eclipse
+.settings/
+.project
+.classpath
+
+# Bỏ qua các file tạm của hệ điều hành
+Thumbs.db
+.DS_Store
+
+# Nếu bạn có file log hoặc file tạm khi chạy web
+*.log
+temp/
